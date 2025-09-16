@@ -1,0 +1,73 @@
+// Quiz data as Array of Objects
+
+// let questions = [
+//   {
+//     question: "Which of the following is NOT a JavaScript data type?",
+//     options: ["String", "Boolean", "Undefined", "Character"],
+//     answer: "Character"
+//   },
+//   {
+//     question: "What will typeof null return in JavaScript?",
+//     options: ["object", "null", "undefined", "number"],
+//     answer: "object"
+//   },
+//   {
+//     question: "Which company developed JavaScript?",
+//     options: ["Microsoft", "Netscape", "Sun Microsystems", "Oracle"],
+//     answer: "Netscape"
+//   },
+//   {
+//     question: "What does === operator do in JavaScript?",
+//     options: ["Compares only values", "Compares values and types", "Assigns values", "Converts types automatically"],
+//     answer: "Compares values and types"
+//   },
+//   {
+//     question: "What is the output of console.log(2 + '2')?",
+//     options: ["4", "22", "NaN", "Error"],
+//     answer: "22"
+//   },
+//   {
+//     question: "Which of the following is used to declare a constant in JavaScript?",
+//     options: ["var", "let", "const", "define"],
+//     answer: "const"
+//   },
+//   {
+//     question: "What is the default value of an uninitialized variable in JavaScript?",
+//     options: ["null", "undefined", "0", "false"],
+//     answer: "undefined"
+//   },
+//   {
+//     question: "Which method is used to convert a JSON string into a JavaScript object?",
+//     options: ["JSON.parse()", "JSON.stringify()", "parse.JSON()", "Object.parse()"],
+//     answer: "JSON.parse()"
+//   },
+//   {
+//     question: "What will Boolean('false') return?",
+//     options: ["false", "true", "'false'", "undefined"],
+//     answer: "true"
+//   },
+//   {
+//     question: "Which of these is NOT a JavaScript loop structure?",
+//     options: ["for", "foreach", "while", "do...while"],
+//     answer: "foreach"
+//   }
+// ];
+
+
+
+// Org Code
+
+// let options = null;
+// let q_a = new Map([
+//     ["Which of the following is NOT a JavaScript data type?","Character"],
+//     ["What will typeof null return in JavaScript?","Object"],
+//     ["Which company developed JavaScript?","Netscape"],
+//     ["What does === operator do in JavaScript?","Compares values and types"],
+//     ["What is the output of console.log(2 + '2')","22"],
+//     ["Which of the following is used to declare a constant in JavaScript?","Const"],
+//     ["What is the default value of an uninitialized variable in JavaScript?","Undefined"],
+//     ["Which method is used to convert a JSON string into a JavaScript object?","JSON.parse()"],
+//     ["What will Boolean('false') return?","True"],
+//     ["Which of these is NOT a JavaScript loop structure?","foreach"],
+// ]);
+
